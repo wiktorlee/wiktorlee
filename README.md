@@ -35,3 +35,15 @@ Learning app for complete beginners. Listens via microphone or MIDI, recognizes 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,react,swift,kotlin,git" />
 </p>
+
+---
+
+## Certifications
+
+<p align="left">
+  <a href="https://www.credly.com/badges/5389cfba-8180-4621-83ab-6379119b6593"><img src="https://images.credly.com/size/340x340/images/70d71df5-f3dc-4380-9b9d-f22513a70417/CCNAITN__1_.png" width="120" alt="CCNA: Introduction to Networks"/></a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/1534a482-0143-4241-98e2-53ff81b0eaac"><img src="https://images.credly.com/size/340x340/images/53f37f83-04a1-4935-9b1e-21a99cc6e1b2/CyberOpsAssoc.png" width="120" alt="CyberOps Associate"/></a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/f5a55ee4-4077-40ea-a593-53cfb2669abe"><img src="https://images.credly.com/size/340x340/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" width="120" alt="Ethical Hacker"/></a>
+</p>
