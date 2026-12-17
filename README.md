@@ -12,7 +12,7 @@
 
 ## Projects
 
-### tendo &nbsp; ![status](https://img.shields.io/badge/status-in%20development-555)
+### tendo
 Wearable band for athletes that stimulates tendons with vibration before training to improve performance. Includes phone and smartwatch apps and training data analysis.
 
 | | |
@@ -20,7 +20,7 @@ Wearable band for athletes that stimulates tendons with vibration before trainin
 | **Embedded** | C, Zephyr RTOS, nRF52840, BLE, PWM |
 | **Apps** | React Native, Swift (iOS), Garmin |
 
-### Piano Tutor &nbsp; ![status](https://img.shields.io/badge/status-in%20development-555)
+### Piano Tutor
 Learning app for complete beginners. Listens via microphone or MIDI, recognizes played keys, compares them with the score and highlights pitch and rhythm mistakes in real time. Guitar and drums planned.
 
 | | |
@@ -33,5 +33,5 @@ Learning app for complete beginners. Listens via microphone or MIDI, recognizes 
 ## Tech stack
 
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,react,swift,kotlin,git" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,react,swift,kotlin,git" />
 </p>
